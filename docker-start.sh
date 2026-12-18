@@ -30,6 +30,18 @@ if [ -z "$REVERB_APP_SECRET" ]; then
     export REVERB_APP_SECRET
 fi
 
+# Alamat publik: Render mengisi RENDER_EXTERNAL_HOSTNAME (mis. fixmate.onrender.com).
+# Browser memakai host ini untuk WebSocket live chat. Set manual bila pakai domain sendiri.
+PUBLIC_HOST="${RENDER_EXTERNAL_HOSTNAME:-localhost}"
+if [ -z "$REVERB_CLIENT_HOST" ]; then
+    REVERB_CLIENT_HOST="$PUBLIC_HOST"
+    export REVERB_CLIENT_HOST
+fi
+if [ -z "$APP_URL" ]; then
+    APP_URL="https://${PUBLIC_HOST}"
+    export APP_URL
+fi
+
 mkdir -p storage/logs storage/app/public storage/framework/cache/data storage/framework/sessions storage/framework/views
 
 FRESH_DATABASE=0

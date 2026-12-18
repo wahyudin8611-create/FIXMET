@@ -1,0 +1,16 @@
+# Render Blueprint: deploy FIXMATE gratis (Dashboard → New → Blueprint → pilih repo ini).
+# Paket free: tidur setelah 15 menit tanpa pengunjung, dan disk tidak permanen
+# (database SQLite & foto upload kembali ke data awal setiap restart/deploy).
+services:
+  - type: web
+    name: fixmate
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /up
+    autoDeploy: true
+    envVars:
+      # Opsional: key gratis dari aistudio.google.com untuk analisis foto AI.
+      - key: GEMINI_API_KEY
+        sync: false

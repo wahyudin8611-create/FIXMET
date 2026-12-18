@@ -4,7 +4,7 @@ FROM php:8.3-apache
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libpng-dev libjpeg62-turbo-dev libwebp-dev libfreetype6-dev libzip-dev unzip \
     && docker-php-ext-configure gd --with-jpeg --with-webp --with-freetype \
-    && docker-php-ext-install gd zip \
+    && docker-php-ext-install gd zip pcntl \
     && a2enmod rewrite headers proxy proxy_http proxy_wstunnel \
     && rm -rf /var/lib/apt/lists/*
 
@@ -36,7 +36,9 @@ RUN composer dump-autoload --optimize --no-dev --no-interaction \
 #   - REVERB_SERVER_*  : alamat Reverb mendengarkan di dalam container
 #   - REVERB_*         : target publikasi sisi-server (Laravel -> Reverb) via localhost
 #   - REVERB_CLIENT_*  : alamat untuk browser (di-proxy Apache -> Reverb);
-#                        override di Render bila domain berubah
+#                        host otomatis = RENDER_EXTERNAL_HOSTNAME (lihat
+#                        docker-start.sh), set REVERB_CLIENT_HOST bila pakai
+#                        domain sendiri
 ENV APP_NAME=FIXMATE \
     APP_ENV=production \
     APP_DEBUG=false \
@@ -54,7 +56,6 @@ ENV APP_NAME=FIXMATE \
     REVERB_HOST=127.0.0.1 \
     REVERB_PORT=8080 \
     REVERB_SCHEME=http \
-    REVERB_CLIENT_HOST=fixmate.site \
     REVERB_CLIENT_PORT=443 \
     REVERB_CLIENT_SCHEME=https
 
