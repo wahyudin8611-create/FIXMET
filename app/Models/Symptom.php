@@ -52,11 +52,6 @@ class Symptom extends Model
         return $this->belongsTo(Device::class);
     }
 
-    public function questions()
-    {
-        return $this->hasMany(Question::class);
-    }
-
     public function ruleSymptoms()
     {
         return $this->hasMany(RuleSymptom::class);

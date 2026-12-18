@@ -1,8 +1,7 @@
 <?php
 
-namespace App\Http\Controllers\User;
+namespace App\Http\Controllers;
 
-use App\Http\Controllers\Controller;
 use App\Models\Consultation;
 use App\Models\Technician;
 use App\Services\CostEstimationService;
@@ -18,16 +17,19 @@ class TechnicianController extends Controller
 
     public function index(Request $request)
     {
-        $technicians = $this->matching->findAll(
-            $request->area,
-            $request->specialization
-        );
+        $area = $request->string('area')->trim()->toString() ?: null;
+        $specialization = $request->string('specialization')->trim()->toString() ?: null;
+
+        $consultation = $this->consultationInContext($request);
+
+        $technicians = ($consultation && $consultation->diagnosis && $specialization === null)
+            ? $this->matching->findForDiagnosis($consultation->diagnosis, $area)
+            : $this->matching->findAll($area, $specialization);
 
         // Bila dibuka dari hasil diagnosis, hitung estimasi biaya dinamis
         // per teknisi berdasarkan analisis kerusakan AI.
         $estimate = null;
         $perTechnician = [];
-        $consultation = $this->consultationInContext($request);
 
         if ($consultation) {
             $estimate = $this->estimation->for($consultation);
@@ -36,14 +38,27 @@ class TechnicianController extends Controller
             }
         }
 
-        return view('user.technicians.index', compact('technicians', 'estimate', 'perTechnician', 'consultation'));
+        return view('technicians.index', compact(
+            'technicians',
+            'estimate',
+            'perTechnician',
+            'consultation',
+            'area',
+            'specialization',
+        ));
     }
 
-    public function show(Technician $technician)
+    public function show(Request $request, Technician $technician)
     {
-        $technician->load('user', 'reviews.user');
+        abort_unless($technician->status === 'verified' && $technician->is_verified, 404);
 
-        return view('user.technicians.show', compact('technician'));
+        $technician->load('user', 'reviews.user');
+        $consultation = $this->consultationInContext($request);
+        $technicianEstimate = $consultation
+            ? $this->estimation->perTechnician($this->estimation->for($consultation), $technician)
+            : null;
+
+        return view('technicians.show', compact('technician', 'consultation', 'technicianEstimate'));
     }
 
     /**

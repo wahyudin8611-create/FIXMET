@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Device extends Model
 {
-    protected $fillable = ['category_id', 'name', 'keywords', 'brand', 'model', 'description'];
+    protected $fillable = ['category_id', 'name', 'slug', 'keywords', 'brand', 'model', 'description'];
 
     /**
      * Words that identify this device in a complaint: its keywords plus its own name.
