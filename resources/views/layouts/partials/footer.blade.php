@@ -14,7 +14,7 @@
                 <div class="flex items-center gap-2">
                     <div class="flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium" style="background: rgba(61,139,122,0.15); color: #5BA897;">
                         <div class="w-1.5 h-1.5 rounded-full bg-fm-primary-light animate-pulse"></div>
-                        Sistem Aktif 24/7
+                        Sistem pakar forward chaining
                     </div>
                 </div>
             </div>

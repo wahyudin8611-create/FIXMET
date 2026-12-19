@@ -15,10 +15,10 @@
 
         @php
             $levels = [
-                ['key' => 'LOW', 'label' => 'Low', 'class' => 'badge-low', 'desc' => 'Perbaikan ringan, tidak memerlukan alat khusus, aman dilakukan sendiri.', 'examples' => 'Ganti filter, bersihkan debu, reset perangkat', 'icon' => 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z'],
-                ['key' => 'MEDIUM', 'label' => 'Medium', 'class' => 'badge-medium', 'desc' => 'Perlu kehati-hatian. Baca panduan lengkap sebelum mencoba sendiri.', 'examples' => 'Ganti layar laptop, perbaiki kipas angin', 'icon' => 'M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'],
-                ['key' => 'HIGH', 'label' => 'High', 'class' => 'badge-high', 'desc' => 'Sistem menyarankan teknisi. Berisiko jika dikerjakan tanpa keahlian.', 'examples' => 'Kompresor AC, komponen kelistrikan utama', 'icon' => 'M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z'],
-                ['key' => 'CRITICAL', 'label' => 'Critical', 'class' => 'badge-critical', 'desc' => 'Hubungi teknisi atau profesional. Jangan coba sendiri.', 'examples' => 'Gas bocor, baterai lithium, tegangan tinggi', 'icon' => 'M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636'],
+                ['key' => 'LOW', 'label' => 'Rendah', 'class' => 'badge-low', 'desc' => 'Perbaikan ringan, tidak memerlukan alat khusus, aman dilakukan sendiri.', 'examples' => 'Ganti filter, bersihkan debu, reset perangkat', 'icon' => 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z'],
+                ['key' => 'MEDIUM', 'label' => 'Sedang', 'class' => 'badge-medium', 'desc' => 'Perlu kehati-hatian. Baca panduan lengkap sebelum mencoba sendiri.', 'examples' => 'Ganti layar laptop, perbaiki kipas angin', 'icon' => 'M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'],
+                ['key' => 'HIGH', 'label' => 'Tinggi', 'class' => 'badge-high', 'desc' => 'Sistem menyarankan teknisi. Berisiko jika dikerjakan tanpa keahlian.', 'examples' => 'Kompresor AC, komponen kelistrikan utama', 'icon' => 'M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z'],
+                ['key' => 'CRITICAL', 'label' => 'Kritis', 'class' => 'badge-critical', 'desc' => 'Hubungi teknisi atau profesional. Jangan coba sendiri.', 'examples' => 'Gas bocor, baterai lithium, tegangan tinggi', 'icon' => 'M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636'],
             ];
         @endphp
 

@@ -2,16 +2,10 @@
 <div class="topbar-gradient text-white py-2.5 relative z-[60]" style="font-size:.75rem;letter-spacing:.01em;">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between">
         <div class="flex items-center gap-2.5">
-            <div class="flex gap-0.5">
-                @for($i = 0; $i < 5; $i++)
-                <svg class="w-3 h-3 text-yellow-300" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                @endfor
-            </div>
-            <span class="font-bold" style="font-variant-numeric:tabular-nums;">4.9</span>
-            <span class="opacity-60 font-medium">(500+ ulasan pengguna)</span>
+            <span class="opacity-80 font-medium">Diagnosis gratis, tanpa perlu daftar akun</span>
         </div>
         <div class="hidden sm:flex items-center gap-2.5">
-            <span class="opacity-60 font-medium">Diagnosis perangkat tersedia 24/7</span>
+            <span class="opacity-60 font-medium">AC · Laptop · Mesin Cuci · HP Android</span>
             <span class="opacity-40">·</span>
             <a href="{{ auth()->check() ? route('diagnosis.create') : route('register') }}" class="font-bold underline underline-offset-2 hover:opacity-80 transition-opacity">Mulai sekarang</a>
         </div>
@@ -39,8 +33,8 @@
 
             {{-- Desktop nav --}}
             <div class="hidden lg:flex flex-1 justify-center items-center gap-5 xl:gap-8 px-4">
-                @foreach([['#layanan','Layanan'],['#cara-kerja','Cara Kerja'],['#etalase','Perangkat'],['#teknisi','Teknisi'],['about','Tentang']] as [$href, $label])
-                <a href="{{ str_starts_with($href, '#') ? $href : route($href) }}" class="text-fm-muted hover:text-fm-dark transition-colors duration-200 font-medium" style="font-size:.875rem;letter-spacing:-.005em;">{{ $label }}</a>
+                @foreach([['home','Beranda'],['how-it-works','Cara Kerja'],['technicians.index','Teknisi'],['about','Tentang']] as [$href, $label])
+                <a href="{{ route($href) }}" class="{{ request()->routeIs($href) ? 'text-fm-primary' : 'text-fm-muted' }} hover:text-fm-dark transition-colors duration-200 font-medium" style="font-size:.875rem;letter-spacing:-.005em;">{{ $label }}</a>
                 @endforeach
             </div>
 
@@ -91,8 +85,8 @@
         class="lg:hidden bg-white border-t border-black/[.06] px-5 py-5"
     >
         <div class="flex flex-col gap-1 mb-4">
-            @foreach([['#layanan','Layanan'],['#cara-kerja','Cara Kerja'],['#etalase','Perangkat'],['#teknisi','Teknisi']] as [$href, $label])
-            <a href="{{ $href }}" @click="open=false" class="block py-2.5 text-sm text-fm-dark hover:text-fm-primary transition-colors font-medium">{{ $label }}</a>
+            @foreach([['home','Beranda'],['how-it-works','Cara Kerja'],['technicians.index','Teknisi'],['about','Tentang']] as [$href, $label])
+            <a href="{{ route($href) }}" @click="open=false" class="block py-2.5 text-sm text-fm-dark hover:text-fm-primary transition-colors font-medium">{{ $label }}</a>
             @endforeach
         </div>
         <div class="flex flex-col gap-2.5 pt-4 border-t border-black/[.06]">

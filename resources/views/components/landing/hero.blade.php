@@ -31,8 +31,8 @@
 
                 <h1 id="hero-heading" class="reveal reveal-d1 display-xl text-white mb-6"
                     style="font-size: clamp(2.25rem, 5.5vw, 3.75rem);">
-                    Dari perangkat rusak hingga perbaikan —
-                    <span class="text-fm-accent">kami bantu semuanya</span>
+                    Foto kerusakannya,
+                    <span class="text-fm-accent">temukan penyebabnya.</span>
                 </h1>
 
                 {{-- Bullet points --}}
@@ -57,18 +57,6 @@
                     <a href="{{ route('register.technician') }}" class="btn-outline-light text-base px-8 py-3.5">Daftar Teknisi</a>
                 </div>
 
-                {{-- Trust badge --}}
-                <div class="reveal reveal-d4 inline-flex items-center gap-3 bg-white/[.06] rounded-xl px-4 py-3 border border-white/[.08]">
-                    <div class="flex gap-0.5">
-                        @for($i = 0; $i < 5; $i++)
-                        <svg class="w-4 h-4 text-fm-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        @endfor
-                    </div>
-                    <div>
-                        <span class="text-white font-bold" style="font-size:.875rem;font-variant-numeric:tabular-nums;">4.9</span>
-                        <span class="text-white/45 ml-1" style="font-size:.8125rem;">dari 500+ ulasan</span>
-                    </div>
-                </div>
             </div>
 
             {{-- Right: Product mockup --}}

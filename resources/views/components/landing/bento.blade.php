@@ -35,7 +35,7 @@ $calmGradients = [
                 Perangkat apa yang rusak?
             </h2>
             <p class="body-lg max-w-lg mx-auto">
-                Pilih kategori perangkat dan mulai diagnosis.
+                Saat ini FIXMATE bisa mendiagnosis empat jenis perangkat berikut.
             </p>
         </div>
 
@@ -46,13 +46,13 @@ $calmGradients = [
             @foreach($devices as $idx => $device)
             <a href="{{ $link }}"
                class="bento-card group block relative overflow-hidden rounded-2xl"
-               style="background: {{ $calmGradients[$idx] ?? $calmGradients[0] }}; {{ $idx < 2 ? 'grid-row: span 1;' : '' }}"
+               style="background: {{ $calmGradients[$device['svg'] ?? $idx] ?? $calmGradients[0] }}; {{ $idx < 2 ? 'grid-row: span 1;' : '' }}"
                aria-label="Diagnosis {{ $device['name'] }}"
             >
                 <div class="aspect-[3/4] sm:aspect-[4/3] flex flex-col">
                     {{-- SVG --}}
                     <div class="absolute inset-0 flex items-center justify-center opacity-[.15] pointer-events-none" aria-hidden="true">
-                        <div style="width:60%;max-width:160px;">{!! $svgs[$idx] ?? '' !!}</div>
+                        <div style="width:60%;max-width:160px;">{!! $svgs[$device['svg'] ?? $idx] ?? '' !!}</div>
                     </div>
 
                     {{-- Gradient overlay --}}

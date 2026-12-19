@@ -36,12 +36,9 @@
                        class="hidden sm:inline-flex items-center text-sm font-semibold text-fm-muted hover:text-fm-dark px-3 py-2 rounded-lg hover:bg-fm-light transition-colors">
                         Masuk
                     </a>
-                    <a href="{{ route('register') }}"
+                    <a href="{{ route('diagnosis.create') }}"
                        class="inline-flex items-center gap-1.5 text-sm font-bold text-white px-4 py-2 rounded-xl shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 bg-fm-primary hover:bg-fm-primary-dark">
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/>
-                        </svg>
-                        Daftar Gratis
+                        Mulai Diagnosis
                     </a>
                 @else
                     @if(auth()->user()->isUser())

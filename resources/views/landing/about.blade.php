@@ -38,8 +38,8 @@
             </div>
             <h2 class="font-bold text-fm-dark mb-3" style="font-size:1.25rem;letter-spacing:-.02em;">Teknologi Kami</h2>
             <p class="body-md">
-                Sistem Expert System kami menggunakan metode Forward Chaining dengan algoritma pencocokan aturan AND logic.
-                Setiap diagnosis menghasilkan nilai confidence yang mencerminkan tingkat keyakinan sistem terhadap kerusakan yang teridentifikasi.
+                Sistem pakar FIXMATE memakai metode forward chaining: gejala dicocokkan dengan aturan, dan semua syarat dalam satu aturan harus terpenuhi.
+                Setiap hasil diberi persentase yang menunjukkan seberapa cocok gejala dengan aturan tersebut.
             </p>
         </div>
     </div>
@@ -73,7 +73,7 @@
             @foreach([
                 ['01', 'Upload Foto', 'Ambil foto perangkat yang bermasalah dari berbagai sudut.'],
                 ['02', 'Jawab Pertanyaan', 'Sistem pakar bertanya lebih lanjut untuk mempersempit diagnosis.'],
-                ['03', 'Lihat Diagnosis', 'Dapatkan hasil diagnosis dengan confidence score dan alasan logis.'],
+                ['03', 'Lihat Diagnosis', 'Dapatkan hasil diagnosis dengan persentase kecocokan dan alasannya.'],
                 ['04', 'Perbaiki / Booking', 'Ikuti panduan mandiri atau booking teknisi terverifikasi.'],
             ] as [$num, $title, $desc])
             <div class="text-center">

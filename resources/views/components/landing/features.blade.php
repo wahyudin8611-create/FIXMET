@@ -6,9 +6,9 @@
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
             @php
                 $advantages = [
-                    ['icon' => 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4', 'title' => 'Diagnosis Akurat', 'desc' => 'Sistem pakar berbasis aturan dengan transparansi penuh — kamu tahu mengapa diagnosis ini muncul.', 'color' => '#3D8B7A'],
-                    ['icon' => 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z', 'title' => 'Teknisi Terverifikasi', 'desc' => 'Setiap teknisi melewati proses verifikasi. Kerjaan rapi, tarif transparan.', 'color' => '#2A6356'],
-                    ['icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'title' => 'Proses Cepat', 'desc' => 'Dari foto sampai diagnosis dalam hitungan menit. Tidak perlu antri atau menunggu.', 'color' => '#E2B85B'],
+                    ['icon' => 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4', 'title' => 'Bisa Dicek Alasannya', 'desc' => 'Diagnosis berasal dari aturan sistem pakar, dan kamu bisa melihat gejala mana yang membuatnya muncul.', 'color' => '#3D8B7A'],
+                    ['icon' => 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z', 'title' => 'Teknisi Terverifikasi', 'desc' => 'Teknisi baru tampil setelah dokumen dan keahliannya dicek admin.', 'color' => '#2A6356'],
+                    ['icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'title' => 'Proses Cepat', 'desc' => 'Upload foto, jawab beberapa pertanyaan ya/tidak, hasilnya langsung keluar.', 'color' => '#E2B85B'],
                     ['icon' => 'M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4', 'title' => 'Panduan Lengkap', 'desc' => 'Perbaikan mandiri dengan panduan bertingkat. Label risiko membantu kamu memutuskan.', 'color' => '#5BA897'],
                 ];
             @endphp
@@ -119,7 +119,7 @@
                     <div style="height:100%;display:flex;flex-direction:column;gap:8px;">
                         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
                             <p style="color:rgba(255,255,255,.85);font-size:13px;font-weight:600;">Panduan Perbaikan</p>
-                            <span style="background:rgba(226,184,91,.15);color:#E2B85B;font-size:10px;font-weight:700;padding:2px 8px;border-radius:99px;border:1px solid rgba(226,184,91,.25);">HIGH RISK</span>
+                            <span style="background:rgba(226,184,91,.15);color:#E2B85B;font-size:10px;font-weight:700;padding:2px 8px;border-radius:99px;border:1px solid rgba(226,184,91,.25);">RISIKO TINGGI</span>
                         </div>
                         @foreach([
                             ['1', 'Matikan AC dan cabut dari listrik', false, '#3D8B7A'],

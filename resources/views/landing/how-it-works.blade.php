@@ -238,9 +238,9 @@
             <div class="grid md:grid-cols-2 gap-6">
                 @foreach([
                     ['Forward Chaining', 'Proses penalaran dari fakta (gejala) menuju kesimpulan (diagnosis), sama seperti cara dokter mendiagnosis pasien.'],
-                    ['AND Logic', 'Semua kondisi aturan harus terpenuhi. Tidak ada "tebakan" — hanya diagnosis yang memiliki cukup bukti yang ditampilkan.'],
-                    ['Confidence Score', 'Setiap hasil dilengkapi persentase keyakinan, sehingga Anda tahu seberapa pasti diagnosisnya.'],
-                    ['Safety First', 'Untuk kerusakan kritis, sistem otomatis menonaktifkan panduan mandiri dan mewajibkan teknisi profesional.'],
+                    ['Semua Syarat Harus Cocok', 'Sebuah diagnosis baru ditampilkan kalau semua gejala dalam aturannya terpenuhi, jadi sistem tidak menebak.'],
+                    ['Persentase Kecocokan', 'Setiap hasil dilengkapi persentase keyakinan, sehingga Anda tahu seberapa pasti diagnosisnya.'],
+                    ['Keselamatan Dulu', 'Untuk kerusakan kritis, sistem otomatis menonaktifkan panduan mandiri dan mewajibkan teknisi profesional.'],
                 ] as [$title, $desc])
                 <div class="flex gap-3 bg-white rounded-xl p-5 border border-black/[.04]">
                     <div class="flex-shrink-0 mt-0.5">

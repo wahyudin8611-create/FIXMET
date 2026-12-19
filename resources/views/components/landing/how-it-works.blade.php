@@ -11,7 +11,7 @@
                     Perangkatmu dilindungi dari awal hingga selesai
                 </h2>
                 <p class="body-lg max-w-md mb-8">
-                    Dari foto kerusakan hingga perbaikan tuntas — proses yang cepat, transparan, dan aman.
+                    Dari foto kerusakan sampai perangkat kembali normal, dalam empat langkah.
                 </p>
                 @auth
                 <a href="{{ route('diagnosis.create') }}" class="btn-primary text-base px-8 py-3.5">Mulai Diagnosis</a>
@@ -26,7 +26,7 @@
                     $steps = [
                         ['num' => '01', 'title' => 'Ceritakan masalahnya', 'desc' => 'Unggah foto perangkat yang bermasalah dan ceritakan gejalanya. Sistem kami mulai menganalisis dari sini.'],
                         ['num' => '02', 'title' => 'Kami diagnosis & analisis', 'desc' => 'Sistem pakar mencocokkan gejala dengan database kerusakan. Jawab pertanyaan lanjutan untuk diagnosis lebih akurat.'],
-                        ['num' => '03', 'title' => 'Dapatkan solusi', 'desc' => 'Lihat hasil diagnosis lengkap dengan confidence score, panduan perbaikan bertingkat, dan label risiko.'],
+                        ['num' => '03', 'title' => 'Dapatkan solusi', 'desc' => 'Lihat hasil diagnosis lengkap dengan persentase kecocokan, panduan perbaikan bertingkat, dan label risiko.'],
                         ['num' => '04', 'title' => 'Perbaiki atau panggil teknisi', 'desc' => 'Ikuti panduan perbaikan mandiri, atau temukan dan booking teknisi terverifikasi terdekat.'],
                     ];
                 @endphp

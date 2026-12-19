@@ -27,7 +27,7 @@
                     Perangkatmu bermasalah?<br>Mulai dari satu foto.
                 </h2>
                 <p class="max-w-md mb-9" style="font-size:1.125rem;line-height:1.75;color:rgba(255,255,255,.45);">
-                    Diagnosis cerdas, panduan perbaikan lengkap, dan teknisi terverifikasi — semua dalam satu platform.
+                    Diagnosis, panduan perbaikan, dan booking teknisi ada di satu tempat.
                 </p>
 
                 <div class="flex flex-wrap gap-4 mb-6">
@@ -51,18 +51,18 @@
                         {{-- Coverage stats --}}
                         <div class="grid grid-cols-2 gap-3">
                             <div class="rounded-xl p-4" style="background:rgba(61,139,122,.1);border:1px solid rgba(61,139,122,.15);">
-                                <p class="text-fm-primary-light font-extrabold" style="font-size:1.5rem;letter-spacing:-.04em;font-variant-numeric:tabular-nums;">25+</p>
-                                <p class="mt-1.5" style="font-size:.8125rem;color:rgba(255,255,255,.45);">Teknisi Terverifikasi</p>
+                                <p class="text-fm-primary-light font-extrabold" style="font-size:1.5rem;letter-spacing:-.04em;font-variant-numeric:tabular-nums;">Gratis</p>
+                                <p class="mt-1.5" style="font-size:.8125rem;color:rgba(255,255,255,.45);">Diagnosis tanpa akun</p>
                             </div>
                             <div class="rounded-xl p-4" style="background:rgba(226,184,91,.1);border:1px solid rgba(226,184,91,.15);">
-                                <p class="text-fm-accent font-extrabold" style="font-size:1.5rem;letter-spacing:-.04em;font-variant-numeric:tabular-nums;">10+</p>
-                                <p class="mt-1.5" style="font-size:.8125rem;color:rgba(255,255,255,.45);">Kategori Perangkat</p>
+                                <p class="text-fm-accent font-extrabold" style="font-size:1.5rem;letter-spacing:-.04em;font-variant-numeric:tabular-nums;">4</p>
+                                <p class="mt-1.5" style="font-size:.8125rem;color:rgba(255,255,255,.45);">Jenis perangkat</p>
                             </div>
                         </div>
                         <div class="rounded-xl p-4" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);">
                             <p class="font-semibold mb-3" style="font-size:.875rem;color:rgba(255,255,255,.65);letter-spacing:-.01em;">Area Layanan</p>
                             <div class="flex flex-wrap gap-2">
-                                @foreach(['Jakarta', 'Bandung', 'Surabaya', 'Yogyakarta', 'Semarang', 'Medan'] as $city)
+                                @foreach(['Jakarta', 'Bekasi', 'Karawang'] as $city)
                                 <span class="px-3 py-1.5 rounded-full font-medium" style="font-size:.75rem;color:rgba(255,255,255,.55);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);">{{ $city }}</span>
                                 @endforeach
                             </div>
@@ -73,8 +73,8 @@
                                     <svg class="w-5 h-5 text-fm-primary-light" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                                 </div>
                                 <div>
-                                    <p class="font-semibold" style="font-size:.875rem;color:rgba(255,255,255,.75);letter-spacing:-.01em;">Respons Cepat</p>
-                                    <p style="font-size:.8125rem;color:rgba(255,255,255,.38);">Rata-rata teknisi merespons dalam 30 menit</p>
+                                    <p class="font-semibold" style="font-size:.875rem;color:rgba(255,255,255,.75);letter-spacing:-.01em;">Chat langsung</p>
+                                    <p style="font-size:.8125rem;color:rgba(255,255,255,.38);">Setelah booking, kamu bisa chat dengan teknisinya</p>
                                 </div>
                             </div>
                         </div>
